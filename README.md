@@ -6,17 +6,17 @@ This repository documents my practical learning of DSP, covering signal generati
 
 #Experiments
 
-| No. | Experiment | Status |
+| No. | Experiment 
 |---|---|---|
-| 01 | Generation of Basic Signals | Planned |
-| 02 | Linear Convolution | Planned |
-| 03 | Circular Convolution | Planned |
-| 04 | Auto-correlation | Planned |
-| 05 | Cross-correlation | Planned |
-| 06 | Butterworth Filter Design | Planned |
-| 07 | Chebyshev Filter Design | Planned |
-| 08 | Upsampling | Planned |
-| 09 | Downsampling | Planned |
+| 01 | Generation of Basic Signals | 
+| 02 | Linear Convolution |
+| 03 | Circular Convolution | 
+| 04 | Auto-correlation |
+| 05 | Cross-correlation |
+| 06 | Butterworth Filter Design | 
+| 07 | Chebyshev Filter Design | 
+| 08 | Upsampling |
+| 09 | Downsampling |
 
 # Tools & Technologies
 
