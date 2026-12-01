@@ -6,8 +6,8 @@ This repository documents my practical learning of DSP, covering signal generati
 
 #Experiments
 
-| No. | Experiment 
-|---|---|---|
+| No. | Experiment  
+
 | 01 | Generation of Basic Signals | 
 | 02 | Linear Convolution |
 | 03 | Circular Convolution | 
